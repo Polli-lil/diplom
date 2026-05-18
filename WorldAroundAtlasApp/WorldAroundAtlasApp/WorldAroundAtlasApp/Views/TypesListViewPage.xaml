@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="WorldAroundAtlasApp.Views.TypesOfDirectoryPage">
+    <StackLayout Padding="20">
+        <Button Text="Обновить данные" Clicked="OnRefreshClicked" />
+
+        <CollectionView x:Name="TypesListView" SelectionMode="Single" SelectionChanged="OnTypeSelected">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <StackLayout Padding="10" BackgroundColor="#F0F0F0" Margin="0,5">
+                        <Label Text="{Binding Name}" FontAttributes="Bold" FontSize="18" />
+                        <Label Text="{Binding Description}" FontSize="14" />
+                    </StackLayout>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+    </StackLayout>
+</ContentPage>
